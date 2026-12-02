@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "libro_troll",
+  "version": "${version}",
+  "name": "Libro Troll",
+  "description": "Un libro dentro de Minecraft: click derecho y lo leés página por página.",
+  "authors": ["Nico"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.nico.librotroll.LibroTrollMod"],
+    "client": ["com.nico.librotroll.client.LibroTrollClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
